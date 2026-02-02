@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <title>ร้านเสื้อ Hip Hop</title>
+  <style>
+    .filter-btn {
+      background: #222;
+      color: #fff;
+      border: 1px solid #e91e63;
+      padding: 8px 16px;
+      margin: 0 5px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: #e91e63;
+    }
+  </style>
+</head>
+
+<link rel="stylesheet" href="style.css">
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>🔥 Hip Hop Clothing Store 🔥</h1>
+    <nav>
+      <a href="#products">สินค้า</a>
+      <a href="#cart">ตะกร้า</a>
+      <a href="#order">สั่งซื้อ</a>
+      <!-- Auth links will be added by script.js -->
+    </nav>
+  </header>
+
+  <!-- ===== BANNER ===== -->
+  <section>
+    <h2>เสื้อผ้า Hip Hop สายดิบ</h2>
+    <p>ของแท้ ราคาดี ส่งไว</p>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section>
+    <h2>สินค้า</h2>
+
+    <!-- หมวดหมู่สินค้า -->
+    <div style="text-align: center; margin-bottom: 20px;">
+      <button onclick="filterProducts('all')" class="filter-btn">ทั้งหมด</button>
+      <button onclick="filterProducts('shirt')" class="filter-btn">เสื้อ</button>
+      <button onclick="filterProducts('pants')" class="filter-btn">กางเกง</button>
+      <button onclick="filterProducts('hat')" class="filter-btn">หมวก</button>
+    </div>
+
+    <section id="products">
+      <!-- Products will be loaded here by script.js -->
+    </section>
+  </section>
+
+
+  <!-- Cart and Order moved to cart.html -->
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <!-- ===== ABOUT SHOP ===== -->
+    <section id="about">
+      <h2>🏪 เกี่ยวกับร้านค้า</h2>
+      <p>
+        Hip Hop Clothing Store เป็นร้านจำหน่ายเสื้อผ้าแนว Hip Hop และ Street Wear
+        สำหรับวัยรุ่นที่ชอบความเท่ ความดิบ และสไตล์ที่เป็นตัวของตัวเอง
+      </p>
+
+      <p>
+        เราคัดเลือกสินค้าคุณภาพดี ราคาย่อมเยา
+        พร้อมบริการจัดส่งรวดเร็วทั่วประเทศ
+      </p>
+    </section>
+
+    <div style="text-align: center; margin-top: 20px; border-top: 1px solid #333; padding-top: 15px;">
+      <p>&copy; 2026 Hip Hop Clothing Store. All rights reserved.</p>
+      <a href="admin_login.html" style="color: #ff4444; font-size: 14px; text-decoration: none;">🔧 จัดการหลังบ้าน
+        (Admin)</a>
+    </div>
+  </footer>
+
+  <script src="default_products.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

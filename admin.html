@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>จัดการสินค้า - Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background: #111;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            color: #fff;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #e91e63;
+        }
+
+        /* Form */
+        .add-form {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+        }
+
+        .add-form h3 {
+            margin-bottom: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 10px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 8px;
+            background: #333;
+            border: none;
+            color: #fff;
+            border-radius: 4px;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #333;
+        }
+
+        th {
+            background: #222;
+            color: #e91e63;
+        }
+
+        tr:hover {
+            background: #1a1a1a;
+        }
+
+        .product-img {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .btn-edit {
+            background: #2196F3;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            margin-right: 5px;
+        }
+
+        .btn-delete {
+            background: #f44336;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>🛠️ Admin Dashboard</h1>
+            <div>
+                <a href="index.html"
+                    style="background: #2196F3; color: white; padding: 10px 15px; text-decoration: none; border-radius: 4px; margin-right: 10px;">🏠
+                    ไปหน้าร้านค้า</a>
+                <button onclick="adminLogout()" style="background: #555;">ออกจากระบบ</button>
+            </div>
+        </div>
+
+        <!-- Add Product Form -->
+        <div class="add-form">
+            <h3>➕ เพิ่มสินค้าใหม่</h3>
+            <div class="form-group">
+                <label>ชื่อสินค้า</label>
+                <input type="text" id="p-name" placeholder="ชื่อสินค้า">
+            </div>
+            <div class="form-group">
+                <label>หมวดหมู่</label>
+                <select id="p-category"
+                    style="width: 100%; padding: 8px; background: #333; border: none; color: #fff; border-radius: 4px;">
+                    <option value="shirt">เสื้อ (Shirt)</option>
+                    <option value="pants">กางเกง (Pants)</option>
+                    <option value="hat">หมวก (Hat)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>ราคา (บาท)</label>
+                <input type="number" id="p-price" placeholder="เช่น 590">
+            </div>
+            <div class="form-group">
+                <label>ลิงก์รูปภาพ (URL)</label>
+                <input type="text" id="p-image" placeholder="https://...">
+            </div>
+            <input type="hidden" id="p-id"> <!-- สำหรับเก็บ ID เวลาแก้ไข -->
+
+            <button onclick="saveProduct()" id="btn-save">บันทึกสินค้า</button>
+            <button onclick="resetForm()" style="background: #777; margin-left: 10px;">ล้างค่า</button>
+        </div>
+
+        <!-- Product List -->
+        <h3>📋 รายการสินค้าทั้งหมด</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>รูป</th>
+                    <th>ชื่อสินค้า</th>
+                    <th>หมวดหมู่</th>
+                    <th>ราคา</th>
+                    <th>จัดการ</th>
+                </tr>
+            </thead>
+            <tbody id="product-table">
+                <!-- JS Will Load Here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="default_products.js"></script>
+    <script src="admin_script.js"></script>
+</body>
+
+</html>

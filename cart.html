@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ตะกร้าสินค้า - Hip Hop Store</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Reuse existing styles, maybe add some specific padding */
+        section {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <h1>🛒 ตะกร้าสินค้าของคุณ</h1>
+        <nav>
+            <a href="index.html">🏠 กลับหน้าร้าน</a>
+            <a href="cart.html" class="active">ตะกร้า</a>
+            <!-- Auth links will be added by script.js -->
+        </nav>
+    </header>
+
+    <!-- ===== CART ===== -->
+    <section id="cart">
+        <h2>สินค้าในตะกร้า</h2>
+
+        <div id="cart-items">
+            <p>กำลังโหลด...</p>
+        </div>
+
+        <p id="total-price" style="font-size: 1.2em; font-weight: bold; margin-top: 20px;">รวมทั้งหมด: 0 บาท</p>
+    </section>
+
+    <!-- ===== ORDER FORM ===== -->
+    <section id="order">
+        <h2>📦 ข้อมูลการสั่งซื้อ</h2>
+
+        <form>
+            <label>ชื่อ - นามสกุล</label><br>
+            <input type="text" id="name"><br><br>
+
+            <label>เบอร์โทร</label><br>
+            <input type="text" id="phone"><br><br>
+
+            <label>ที่อยู่จัดส่ง</label><br>
+            <textarea id="address"></textarea><br><br>
+
+            <label>หลักฐานการโอนเงิน (สลิป)</label><br>
+            <input type="file" id="slip" accept="image/*"><br><br>
+
+            <button type="button" onclick="submitOrder()">ยืนยันการสั่งซื้อ</button>
+        </form>
+    </section>
+
+    <!-- ===== PAYMENT INFO ===== -->
+    <section>
+        <h2>💳 ชำระเงิน & แจ้งสลิป</h2>
+        <h3>🏦 โอนเงินผ่านธนาคาร</h3>
+        <p><strong>ธนาคาร:</strong> ออมสิน</p>
+        <p><strong>เลขบัญชี:</strong> 020365411774</p>
+        <p><strong>ชื่อบัญชี:</strong> ณัฏฐากร พุฒกลาง</p>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <div style="text-align: center; margin-top: 50px; padding: 20px; background: #111;">
+        <p>&copy; 2025 Hip Hop Clothing Store.</p>
+    </div>
+
+    <script src="default_products.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

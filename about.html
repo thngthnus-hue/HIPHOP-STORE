@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ผู้จัดทำ - Hip Hop Store</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .creator-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .creator-card {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 10px;
+            padding: 30px;
+            width: 300px;
+            text-align: center;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .creator-card:hover {
+            transform: translateY(-5px);
+            border-color: #e91e63;
+        }
+
+        .creator-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #e91e63;
+            margin-bottom: 20px;
+        }
+
+        .creator-name {
+            font-size: 1.5em;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .creator-role {
+            color: #ff4444;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .creator-bio {
+            color: #aaa;
+            font-size: 0.9em;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <h1>👥 ผู้จัดทำ (Creators)</h1>
+        <nav>
+            <a href="index.html">🏠 กลับหน้าร้าน</a>
+            <!-- Links added by script.js -->
+        </nav>
+    </header>
+
+    <section>
+        <h2 style="text-align: center;">Meet the Team</h2>
+        <p style="text-align: center; color: #888;">ผู้พัฒนาและดูแลระบบ Hip Hop Clothing Store</p>
+
+        <div class="creator-container">
+
+            <!-- Creator 1 -->
+            <div class="creator-card">
+                <!-- Placeholder Image -->
+                <img src="บีม.png" class="creator-img" alt="Creator 1">
+                <h3 class="creator-name">ณัฏฐากร พุฒกลาง</h3>
+                <p class="creator-role">Full Stack Developer</p>
+                <p class="creator-bio">
+                    ผู้ดูแลระบบหลังบ้าน และพัฒนาฟีเจอร์ต่างๆ ของเว็บไซต์
+                    ชอบเขียนโค้ดและฟังเพลง Hip Hop
+                </p>
+            </div>
+
+            <!-- Creator 2 -->
+            <div class="creator-card">
+                <!-- Placeholder Image -->
+                <img src="ป่องเป๋ง.jpg" class="creator-img" style="border-color: #2196F3;" alt="Creator 2">
+                <h3 class="creator-name">วัชรพล บุตรสำโรง</h3>
+                <p class="creator-role">UI/UX Designer</p>
+                <p class="creator-bio">
+                    ผู้ออกแบบหน้าตาเว็บไซต์ และคัดเลือกสินค้าแฟชั่นสุดเท่
+                    เน้นความสวยงามและการใช้งานที่ง่าย
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <div style="text-align: center; margin-top: 50px; padding: 20px; border-top: 1px solid #333;">
+        <p>&copy; 2025 Hip Hop Clothing Store. All rights reserved.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
